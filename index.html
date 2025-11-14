@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Estadísticas</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@1/css/pico.min.css">
+</head>
+<body>
+    <main class="container">
+        <h1>Calculadora Estadística</h1>
+
+        <label for="inputNums">Ingresa números separados por comas:</label>
+        <input id="inputNums" type="text" placeholder="Ej: 10,20,30,40" />
+
+        <button onclick="calc()">Calcular</button>
+
+        <section>
+            <h3>Resultados</h3>
+            <ul id="results" class="results-list"></ul>
+        </section>
+    </main>
+
+    <script src="refactor.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
